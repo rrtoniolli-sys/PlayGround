@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <title>Neon Tetris</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <aside class="side left-side">
+      <section class="panel score-panel">
+        <span class="label">SCORE</span>
+        <strong id="score">000000</strong>
+        <div class="stat-row"><span>LINES</span><b id="lines">0</b></div>
+        <div class="stat-row"><span>LEVEL</span><b id="level">1</b></div>
+      </section>
+    </aside>
+
+    <section class="board-wrap">
+      <div class="board-frame">
+        <canvas id="board" width="300" height="600" aria-label="Tetris game board"></canvas>
+        <div id="overlay" class="overlay">
+          <div class="overlay-card">
+            <p id="overlay-kicker">READY?</p>
+            <h1 id="overlay-title">TETRIS</h1>
+            <button id="startBtn">START GAME</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="side right-side">
+      <section class="panel next-panel">
+        <span class="label">NEXT</span>
+        <canvas id="next" width="120" height="120"></canvas>
+      </section>
+      <button id="pauseBtn" class="pause-btn" aria-label="Pause game">Ⅱ</button>
+    </aside>
+
+    <nav class="touch-controls" aria-label="Game controls">
+      <button data-action="left" aria-label="Move left">◀</button>
+      <button data-action="rotate" aria-label="Rotate">↻</button>
+      <button data-action="right" aria-label="Move right">▶</button>
+      <button data-action="down" aria-label="Soft drop">▼</button>
+      <button data-action="drop" aria-label="Hard drop">⤓</button>
+    </nav>
+  </main>
+  <link rel="icon" href="data:," />
+  <script src="game.js"></script>
+</body>
+</html>
